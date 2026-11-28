@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=F0883E&height=200&section=header&text=Hi,%20I'm%20Aaditya%20👋&fontSize=46&fontColor=0D1117&animation=fadeIn&fontAlignY=36&desc=I%20build%20AI%20agents%20and%20automation%20tools&descSize=18&descAlignY=58&descColor=0D1117" width="100%"/>
 
 <p align="center">
-  <img src="assets/terminal.svg?v=3" alt="Terminal listing my projects" width="100%" />
+  <img src="assets/projects-terminal.svg" alt="Terminal listing my projects" width="100%" />
 </p>
 
 <p align="center">
