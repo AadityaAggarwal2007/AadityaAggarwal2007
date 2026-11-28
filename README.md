@@ -48,15 +48,15 @@ I'm a student at SGGSCC, University of Delhi.
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,nodejs,nextjs,react,fastapi,sqlite,postgres,prisma,gcp,git,linux,vercel&theme=dark&perline=8" />
+  <img src="assets/skills.svg" alt="Python, TypeScript, JavaScript, Node.js, Next.js, React, FastAPI, SQLite, Postgres, Prisma, Google Cloud, Git, Linux, Vercel, Excel, Power BI" />
 </p>
 
 ## 🐍 My contributions, eaten
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AadityaAggarwal2007/AadityaAggarwal2007/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AadityaAggarwal2007/AadityaAggarwal2007/output/github-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/AadityaAggarwal2007/AadityaAggarwal2007/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AadityaAggarwal2007/AadityaAggarwal2007/output/github-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AadityaAggarwal2007/AadityaAggarwal2007/output/github-snake.svg?v=2" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/AadityaAggarwal2007/AadityaAggarwal2007/output/github-snake-dark.svg?v=2" />
 </picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1F6FEB&height=110&section=footer" width="100%"/>
