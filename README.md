@@ -1,15 +1,15 @@
 # Hi, I'm Aaditya 👋
 
-I build **AI agents and automation tools** that do real work: a multi-agent assistant that runs my day, an outreach platform that found me an internship offer, and data tools that turn messy files into answers.
+I build **AI agents and automation tools** that do real work: a multi-agent assistant that runs my day, an outreach platform that books real conversations, and data tools that turn messy files into answers.
 
-I'm a student at SGGSCC, University of Delhi, looking for an **AI / agentic-workflow internship**.
+I'm a student at SGGSCC, University of Delhi.
 
 ## What I've built
 
 | Project | What it is | Built with |
 |---|---|---|
 | [**Axon**](https://github.com/AadityaAggarwal2007/axon-ai-agent) | My personal multi-agent assistant. A head agent hands work to calendar, coding, WhatsApp-triage and college sub-agents, with shared graph memory and background checks that survive restarts. | Claude, Gemini, Node.js, SQLite, Google APIs |
-| [**InternReach**](https://github.com/AadityaAggarwal2007/internreach-ai-outreach) | A cold-email platform with scheduled Gmail sending, threaded follow-ups, bounce clean-up, and an LLM that sorts replies and drafts answers. It got me a paid internship offer. | Next.js, TypeScript, Prisma, LLM |
+| [**InternReach**](https://github.com/AadityaAggarwal2007/internreach-ai-outreach) | A cold-email platform with scheduled Gmail sending, threaded follow-ups, bounce clean-up, and an LLM that sorts replies and drafts answers. | Next.js, TypeScript, Prisma, LLM |
 | [**LeadHunter Pro**](https://github.com/AadityaAggarwal2007/lead-finder) | Scrapes Google Maps, scores each business with Gemini on how likely it is to buy a website, and ranks who to call first. | Python, Playwright, FastAPI, Gemini |
 | [**Alarm**](https://github.com/AadityaAggarwal2007/ALARM) | A planner where every block is an alarm you must solve your way out of, plus an LLM-ready API (self-describing, dry-run-checked writes) so an AI agent can plan my day. | Next.js, Web Push, SQLite |
 | [**AutoInsight Engine**](https://github.com/AadityaAggarwal2007/AutoInsight-Engine) | Give it any sales file: it detects the columns itself, finds KPIs, trends and 80/20 drivers, writes the insights and exports a PDF. | Python, pandas |
