@@ -1,19 +1,19 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F0883E&height=200&section=header&text=Hi,%20I'm%20Aaditya%20👋&fontSize=46&fontColor=0D1117&animation=fadeIn&fontAlignY=36&desc=I%20build%20AI%20agents%20and%20automation%20tools&descSize=18&descAlignY=58&descColor=0D1117" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F6FEB&height=200&section=header&text=Hi,%20I'm%20Aaditya%20👋&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=I%20build%20AI%20agents%20and%20automation%20tools&descSize=18&descAlignY=58&descColor=FFFFFF" width="100%"/>
 
 <p align="center">
-  <img src="assets/projects-terminal.svg" alt="Terminal listing my projects" width="100%" />
+  <img src="assets/projects.svg" alt="Terminal listing my projects" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/AadityaAggarwal2007">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=F0883E&center=true&vCenter=true&width=620&lines=I+build+AI+agents+that+do+real+work;Thousands+of+cold+emails+sent+by+tools+I+built;Lead+finders%2C+alarms%2C+data+engines%2C+assistants;Student+at+SGGSCC%2C+University+of+Delhi" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=I+build+AI+agents+that+do+real+work;Thousands+of+cold+emails+sent+by+tools+I+built;Lead+finders%2C+alarms%2C+data+engines%2C+assistants;Student+at+SGGSCC%2C+University+of+Delhi" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Delhi,%20India-238636?style=flat-square&logo=googlemaps&logoColor=white" />
-  <a href="mailto:aadityaaggarwal3526@gmail.com"><img src="https://img.shields.io/badge/Email%20me-F0883E?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=AadityaAggarwal2007&label=Profile%20views&color=1F6FEB&style=flat-square" />
+  <a href="mailto:aadityaaggarwal3526@gmail.com"><img src="https://img.shields.io/badge/Email%20me-1F6FEB?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AadityaAggarwal2007&label=Profile%20views&color=238636&style=flat-square" />
 </p>
 
 ## 🧠 About me
@@ -58,4 +58,4 @@ I'm a student at SGGSCC, University of Delhi.
   <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/AadityaAggarwal2007/AadityaAggarwal2007/output/github-snake-dark.svg" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F0883E&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F6FEB&height=110&section=footer" width="100%"/>

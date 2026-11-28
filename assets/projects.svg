@@ -7,7 +7,7 @@
 <circle cx="24" cy="21" r="7" fill="#F85149"/><circle cx="46" cy="21" r="7" fill="#E3B341"/><circle cx="68" cy="21" r="7" fill="#3FB950"/>
 <text x="440" y="26" text-anchor="middle" fill="#8B949E" style="font-size:13px">aaditya@dev: ~/projects</text>
 <text class="l l0" x="28" y="72"><tspan fill="#3FB950">aaditya@dev</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#8B949E">$ </tspan><tspan fill="#E6EDF3">whoami</tspan></text>
-<text class="l l1" x="28" y="94"><tspan fill="#E6EDF3">Aaditya Aggarwal</tspan><tspan fill="#8B949E">  ·  </tspan><tspan fill="#F0883E">builds AI agents and automation tools</tspan><tspan fill="#8B949E">  ·  </tspan><tspan fill="#8B949E">Delhi</tspan></text>
+<text class="l l1" x="28" y="94"><tspan fill="#E6EDF3">Aaditya Aggarwal</tspan><tspan fill="#8B949E">  ·  </tspan><tspan fill="#58A6FF">builds AI agents and automation tools</tspan><tspan fill="#8B949E">  ·  </tspan><tspan fill="#8B949E">Delhi</tspan></text>
 <text class="l l2" x="28" y="116"><tspan fill="#3FB950">aaditya@dev</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#8B949E">$ </tspan><tspan fill="#E6EDF3">ls projects/</tspan></text>
 <text class="l l3" x="28" y="138"><tspan fill="#3FB950">● </tspan><tspan fill="#E3B341">axon          </tspan><tspan fill="#E6EDF3">an AI assistant built from several agents</tspan></text>
 <text class="l l4" x="28" y="160"><tspan fill="#3FB950">● </tspan><tspan fill="#E3B341">internreach   </tspan><tspan fill="#E6EDF3">cold email at scale, with an LLM reading the replies</tspan></text>
@@ -16,5 +16,5 @@
 <text class="l l7" x="28" y="226"><tspan fill="#3FB950">● </tspan><tspan fill="#E3B341">autoinsight   </tspan><tspan fill="#E6EDF3">any sales file in, plain English insights out</tspan></text>
 <text class="l l8" x="28" y="248"><tspan fill="#3FB950">● </tspan><tspan fill="#E3B341">mailetl       </tspan><tspan fill="#E6EDF3">Gmail attachments straight into Excel</tspan></text>
 <text class="l l9" x="28" y="270"><tspan fill="#3FB950">aaditya@dev</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#8B949E">$ </tspan></text>
-<rect class="cur" x="163" y="256" width="9" height="18" fill="#F0883E"/>
+<rect class="cur" x="163" y="256" width="9" height="18" fill="#58A6FF"/>
 </svg>
