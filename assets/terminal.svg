@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" role="img" aria-label="Terminal: Aaditya builds AI agents">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:15px;white-space:pre}</style>
+<rect x="1" y="1" width="878" height="358" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<rect x="1" y="1" width="878" height="40" rx="12" fill="#161B22"/>
+<rect x="1" y="29" width="878" height="12" fill="#161B22"/>
+<line x1="1" y1="41" x2="879" y2="41" stroke="#30363D" stroke-width="2"/>
+<circle cx="24" cy="21" r="7" fill="#F85149"/><circle cx="46" cy="21" r="7" fill="#E3B341"/><circle cx="68" cy="21" r="7" fill="#3FB950"/>
+<text x="440" y="26" text-anchor="middle" fill="#8B949E" style="font-size:13px">aaditya@axon: ~ (agents online)</text>
+<defs>
+<clipPath id="c0"><rect x="0" y="74" width="0" height="24"><animate attributeName="width" from="0" to="880" begin="0.4s" dur="0.5s" fill="freeze"/></rect></clipPath>
+<clipPath id="c1"><rect x="0" y="98" width="0" height="24"><animate attributeName="width" from="0" to="880" begin="1.2s" dur="0.01s" fill="freeze"/></rect></clipPath>
+<clipPath id="c2"><rect x="0" y="122" width="0" height="24"><animate attributeName="width" from="0" to="880" begin="2.0s" dur="0.6s" fill="freeze"/></rect></clipPath>
+<clipPath id="c3"><rect x="0" y="146" width="0" height="24"><animate attributeName="width" from="0" to="880" begin="2.9s" dur="0.01s" fill="freeze"/></rect></clipPath>
+<clipPath id="c4"><rect x="0" y="170" width="0" height="24"><animate attributeName="width" from="0" to="880" begin="3.3s" dur="0.01s" fill="freeze"/></rect></clipPath>
+<clipPath id="c5"><rect x="0" y="194" width="0" height="24"><animate attributeName="width" from="0" to="880" begin="3.7s" dur="0.01s" fill="freeze"/></rect></clipPath>
+<clipPath id="c6"><rect x="0" y="218" width="0" height="24"><animate attributeName="width" from="0" to="880" begin="4.1s" dur="0.01s" fill="freeze"/></rect></clipPath>
+<clipPath id="c7"><rect x="0" y="242" width="0" height="24"><animate attributeName="width" from="0" to="880" begin="4.5s" dur="0.01s" fill="freeze"/></rect></clipPath>
+<clipPath id="c8"><rect x="0" y="266" width="0" height="24"><animate attributeName="width" from="0" to="880" begin="5.3s" dur="0.6s" fill="freeze"/></rect></clipPath>
+<clipPath id="c9"><rect x="0" y="290" width="0" height="24"><animate attributeName="width" from="0" to="880" begin="6.1s" dur="0.01s" fill="freeze"/></rect></clipPath>
+<clipPath id="c10"><rect x="0" y="314" width="0" height="24"><animate attributeName="width" from="0" to="880" begin="6.9s" dur="0.01s" fill="freeze"/></rect></clipPath>
+</defs>
+<text x="28" y="92" clip-path="url(#c0)"><tspan fill="#3FB950">aaditya@axon</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#8B949E">$ </tspan><tspan fill="#E6EDF3">whoami</tspan></text>
+<text x="28" y="116" clip-path="url(#c1)"><tspan fill="#E6EDF3">Aaditya Aggarwal</tspan><tspan fill="#8B949E">  ·  </tspan><tspan fill="#C084FC">builds AI agents and automation tools</tspan><tspan fill="#8B949E">  ·  </tspan><tspan fill="#8B949E">Delhi</tspan></text>
+<text x="28" y="140" clip-path="url(#c2)"><tspan fill="#3FB950">aaditya@axon</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#8B949E">$ </tspan><tspan fill="#E6EDF3">axon status</tspan></text>
+<text x="28" y="164" clip-path="url(#c3)"><tspan fill="#3FB950">● </tspan><tspan fill="#E3B341">clerk    </tspan><tspan fill="#E6EDF3">runs my calendar and plans tomorrow</tspan></text>
+<text x="28" y="188" clip-path="url(#c4)"><tspan fill="#3FB950">● </tspan><tspan fill="#E3B341">coder    </tspan><tspan fill="#E6EDF3">builds and fixes code, 3 jobs at a time</tspan></text>
+<text x="28" y="212" clip-path="url(#c5)"><tspan fill="#3FB950">● </tspan><tspan fill="#E3B341">scout    </tspan><tspan fill="#E6EDF3">reads WhatsApp, pings me only when it matters</tspan></text>
+<text x="28" y="236" clip-path="url(#c6)"><tspan fill="#3FB950">● </tspan><tspan fill="#E3B341">watches  </tspan><tspan fill="#E6EDF3">background checks that survive restarts</tspan></text>
+<text x="28" y="260" clip-path="url(#c7)"><tspan fill="#3FB950">● </tspan><tspan fill="#E3B341">memory   </tspan><tspan fill="#E6EDF3">one graph every agent shares</tspan></text>
+<text x="28" y="284" clip-path="url(#c8)"><tspan fill="#3FB950">aaditya@axon</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#8B949E">$ </tspan><tspan fill="#E6EDF3">ls projects/</tspan></text>
+<text x="28" y="308" clip-path="url(#c9)"><tspan fill="#58A6FF">axon</tspan><tspan fill="#58A6FF">   internreach</tspan><tspan fill="#58A6FF">   leadhunter</tspan><tspan fill="#58A6FF">   alarm</tspan><tspan fill="#58A6FF">   autoinsight</tspan><tspan fill="#58A6FF">   mailetl</tspan></text>
+<text x="28" y="332" clip-path="url(#c10)"><tspan fill="#3FB950">aaditya@axon</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#8B949E">$ </tspan></text>
+<rect x="172" y="318" width="9" height="18" fill="#C084FC" opacity="0"><set attributeName="opacity" to="1" begin="6.9s"/><animate attributeName="opacity" values="1;1;0;0" dur="1.06s" begin="6.9s" repeatCount="indefinite"/></rect>
+</svg>

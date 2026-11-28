@@ -1,4 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=161B22&height=200&section=header&text=Hi,%20I'm%20Aaditya%20👋&fontSize=46&fontColor=F0F6FC&animation=fadeIn&fontAlignY=36&desc=I%20build%20AI%20agents%20and%20automation%20tools&descSize=18&descAlignY=58" width="100%"/>
+<h1 align="center">Hi, I'm Aaditya 👋</h1>
+
+<p align="center">
+  <img src="assets/terminal.svg" alt="aaditya@axon terminal: whoami, axon status, ls projects" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://github.com/AadityaAggarwal2007">
@@ -7,9 +11,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Delhi,%20India-7F00FF?style=flat-square&logo=googlemaps&logoColor=white" />
-  <a href="mailto:aadityaaggarwal3526@gmail.com"><img src="https://img.shields.io/badge/Email%20me-C026D3?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=AadityaAggarwal2007&label=Profile%20views&color=00b4d8&style=flat-square" />
+  <img src="https://img.shields.io/badge/Delhi,%20India-238636?style=flat-square&logo=googlemaps&logoColor=white" />
+  <a href="mailto:aadityaaggarwal3526@gmail.com"><img src="https://img.shields.io/badge/Email%20me-8957E5?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AadityaAggarwal2007&label=Profile%20views&color=1F6FEB&style=flat-square" />
 </p>
 
 ## 🧠 About me
@@ -54,4 +58,3 @@ I'm a student at SGGSCC, University of Delhi.
   <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/AadityaAggarwal2007/AadityaAggarwal2007/output/github-snake-dark.svg" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=161B22&height=110&section=footer" width="100%"/>
