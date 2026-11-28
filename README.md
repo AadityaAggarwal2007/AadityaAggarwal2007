@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:C026D3,100:00D4FF&height=200&section=header&text=Hi,%20I'm%20Aaditya%20👋&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=I%20build%20AI%20agents%20and%20automation%20tools&descSize=18&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=161B22&height=200&section=header&text=Hi,%20I'm%20Aaditya%20👋&fontSize=46&fontColor=F0F6FC&animation=fadeIn&fontAlignY=36&desc=I%20build%20AI%20agents%20and%20automation%20tools&descSize=18&descAlignY=58" width="100%"/>
 
 <p align="center">
   <a href="https://github.com/AadityaAggarwal2007">
@@ -54,4 +54,4 @@ I'm a student at SGGSCC, University of Delhi.
   <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/AadityaAggarwal2007/AadityaAggarwal2007/output/github-snake-dark.svg" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:C026D3,100:7F00FF&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=161B22&height=110&section=footer" width="100%"/>
