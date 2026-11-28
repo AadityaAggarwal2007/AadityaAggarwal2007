@@ -43,7 +43,7 @@ I'm a student at SGGSCC, University of Delhi.
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,nodejs,nextjs,react,fastapi,sqlite,postgres,prisma,playwright,gcp,git,linux,vercel&theme=dark&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,nodejs,nextjs,react,fastapi,sqlite,postgres,prisma,gcp,git,linux,vercel&theme=dark&perline=8" />
 </p>
 
 ## 🐍 My contributions, eaten
